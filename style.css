@@ -1,0 +1,74 @@
+/* ----- Global Styles ----- */
+body {
+  margin: 0;
+  padding: 0;
+  background: #000;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+/* Glowing text */
+h1 {
+  font-size: 2.8rem;
+  margin-bottom: 20px;
+  text-shadow: 0 0 10px #ffffff90, 0 0 20px #ffffff60;
+}
+
+/* Paragraph styling */
+p {
+  max-width: 700px;
+  line-height: 1.6;
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+}
+
+/* Glowy link */
+a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  text-shadow: 0 0 8px #ffffff80;
+}
+a:hover {
+  text-shadow: 0 0 15px #ffffffd0;
+}
+
+/* Video styling */
+video {
+  width: 100%;
+  max-width: 450px;
+  height: auto;
+  margin: 20px 0;
+  border-radius: 10px;
+  box-shadow: 0 0 15px #ffffff70;
+}
+
+/* ----- RESPONSIVE DESIGN ----- */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 2.2rem;
+  }
+  p {
+    font-size: 1rem;
+  }
+  video {
+    max-width: 380px;
+  }
+}
+
+@media (max-width: 480px) {
+  h1 {
+    font-size: 1.8rem;
+  }
+  p {
+    font-size: 0.95rem;
+  }
+  video {
+    max-width: 320px;
+  }
+}
